@@ -5,7 +5,8 @@ To create a better animated gif, I adapted the example FFMPEG scripts from [here
 The first step is to install FFMPEG, if you have homebrew installed, then run `brew install ffmpeg`.
 
 Next, copy this script:
-```
+
+```sh
 #!/bin/sh
 
 palette=`mktemp -d`"/palette.png"
