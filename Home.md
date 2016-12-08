@@ -1,1 +1,1 @@
-Welcome to the RIGImageGallery wiki!
+[How to create animated gifs](https://github.com/Raizlabs/RIGImageGallery/wiki/Animated-GIF-Creation)
